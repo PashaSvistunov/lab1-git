@@ -5,7 +5,7 @@ void greet() {
 }
 
 int main() {
-    std::cout << "Hello, World!" << std::endl;
+    std::cout << "Hello from conflict-branch!" << std::endl;
     greet();
     std::cout << "Version 1.0" << std::endl;
     return 0;
